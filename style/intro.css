@@ -1,0 +1,48 @@
+html {
+    scroll-behavior: smooth;
+}
+
+#intro {
+    padding: 1px;
+    height: 750px;
+    max-width: 100%;
+    background-image: url(/assets/images/background-intro.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+#info {
+    border: solid 1px white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+    #profile-avatar {
+        display: flex;
+        /* border: pink solid 1px; */
+        justify-self: center;
+        width: 91px;
+        height: 91px;
+        position: relative;
+
+        img {
+            border-radius: 50%;
+            border: 2px solid var(--red);
+            padding: 4px;
+            width: 87px;
+            height: 87px;
+            object-fit: cover;
+        }
+
+        img+img {
+            border: none;
+            position: absolute;
+            width: 32px;
+            height: 32px;
+            bottom: 0px;
+            right: 0px;
+        }
+
+    }
+
+}
