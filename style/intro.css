@@ -2,9 +2,13 @@ html {
     scroll-behavior: smooth;
 }
 
-#intro {
-    padding: 1px;
-    height: 750px;
+#intro-page {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 120px;
+    padding-bottom: 57px;
+    /* height: 750px; */
     max-width: 100%;
     background-image: url(/assets/images/background-intro.png);
     background-repeat: no-repeat;
@@ -12,18 +16,15 @@ html {
 }
 
 #info {
-    border: solid 1px white;
-    display: flex;
-    align-items: center;
-    flex-direction: column;
 
     #profile-avatar {
         display: flex;
-        /* border: pink solid 1px; */
         justify-self: center;
         width: 91px;
         height: 91px;
         position: relative;
+        margin-bottom: 56px;
+
 
         img {
             border-radius: 50%;
@@ -41,8 +42,45 @@ html {
             height: 32px;
             bottom: 0px;
             right: 0px;
+            object-fit: fill;
         }
-
     }
 
+    #introduction-texts {
+        color: var(--gray-300);
+        text-align: center;
+
+        p:first-of-type {
+            margin-bottom: 8px;
+        }
+
+        :nth-child(2) {
+            margin-bottom: 20px;
+        }
+        
+    }
+
+    #tags {
+      margin-block: 80px;
+      display: flex;
+      gap: 16px;
+      justify-self: center;
+
+      div {
+        font: var(--text-md);
+        color: var(--gray-200);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 16px;
+        background-color: var(--gray-400);
+        border-radius: 999px;
+
+        img {
+            width: 24px;
+            height: 24px;
+        }
+      }
+
+    }
 }

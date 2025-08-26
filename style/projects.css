@@ -1,7 +1,60 @@
-#projects {
-    padding: 1px;
-    height: 750px;
-    width: 1366;
+#projects-page {
+    /* height: auto; */
+    /* min-height: 100vh; */
+    width: auto;
+    /* Set the padding */
+    /* height: 7500px;
+    max-width: 13660px; */
+    padding: 72px 120px 144px 120px;
     background-color: var(--gray-500);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 56px;
     /* The background of the page 2 is already on the code. It looks like it's just one massive page because they are the same color, the --gray-500 above*/
+}
+
+.cardsbox {
+    /* Set a margin to the grid */
+     display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 24px;
+    margin-top: 56px;
+
+    article {
+        display: flex;
+        flex-flow: column;
+        align-items: center;
+        width: 330px;
+        height: 280px;
+        padding: 12px;
+        border-radius: 12px;
+        background: var(--gray-400);
+
+        img {
+            width: 306px;
+            height: 156px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        header {
+
+            h2 {
+                font: var(--title-sm);
+                color: var(--gray-100);
+                margin-bottom: 8px;
+            }
+
+            p {
+                font: var(--text-sm);
+                color: var(--gray-200) ;
+            }
+        }
+    }
+}
+
+.cardsbox article:hover {
+    outline: 1.5px solid var(--gray-300);
 }
